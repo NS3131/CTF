@@ -1,0 +1,17 @@
+{
+  "name": "ctf-typescript-fundamentals",
+  "version": "1.0.0",
+  "description": "TypeScript fundamentals exercise - Vehicle interface and Car class",
+  "main": "vehicle.js",
+  "scripts": {
+    "build": "tsc vehicle.ts",
+    "start": "node vehicle.js",
+    "dev": "tsc vehicle.ts && node vehicle.js"
+  },
+  "keywords": ["typescript", "interface", "class", "vehicle", "ctf"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
